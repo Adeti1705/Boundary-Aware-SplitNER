@@ -1,0 +1,1 @@
+Implemented a modified SplitNER pipeline for noisy social media text using BERTweet on WNUT17, leveraging character-level CNNs and orthographic encoders while adding start/end boundary prediction heads and weighted boundary loss for improved span detection. Achieved 54.03% micro-F1 with mixed-precision training.
